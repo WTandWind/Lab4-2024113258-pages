@@ -1,0 +1,16 @@
+site_name: 2024113258 的个人主页
+site_url: https://WTandWind.github.io/Lab4-2024113258-pages/
+site_description: 哈尔滨工业大学 计算学部 软件工程 本科生个人主页
+
+theme:
+  name: material
+  language: zh
+  palette:
+    primary: indigo
+    accent: indigo
+
+nav:
+  - 首页: index.md
+  - 科研经历: research.md
+  - 项目经历: projects.md
+  - 获奖情况: awards.md
